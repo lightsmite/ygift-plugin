@@ -1,0 +1,27 @@
+{
+  "name": "ygift",
+  "displayName": "YGift (GiftChecker)",
+  "version": "1.2.2",
+  "description": "Public read-only price estimates, trait rarity, floor history, recent sales, and cheapest live listings for Telegram collectible gifts.",
+  "author": {
+    "name": "lightsmite",
+    "url": "https://github.com/lightsmite"
+  },
+  "homepage": "https://ygift.app/",
+  "repository": "https://github.com/lightsmite/ygift-plugin",
+  "license": "MIT",
+  "keywords": [
+    "telegram",
+    "gifts",
+    "collectibles",
+    "ton",
+    "stars",
+    "prices",
+    "rarity",
+    "mcp"
+  ],
+  "documentationUrl": "https://ygift.app/mcp-docs",
+  "supportUrl": "https://ygift.app/support",
+  "privacyPolicyUrl": "https://ygift.app/privacy",
+  "termsOfServiceUrl": "https://ygift.app/terms"
+}
