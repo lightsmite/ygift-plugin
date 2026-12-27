@@ -1,0 +1,23 @@
+{
+  "name": "ygift",
+  "description": "YGift (GiftChecker): read-only Telegram collectible gift prices, rarity, floor history, and listings.",
+  "owner": {
+    "name": "lightsmite",
+    "url": "https://github.com/lightsmite"
+  },
+  "plugins": [
+    {
+      "name": "ygift",
+      "source": "./",
+      "description": "Check Telegram collectible gift prices in Stars, TON, and USD, trait rarity, floor history, recent sales, and cheapest listings (read-only, no sign-in).",
+      "category": "finance",
+      "tags": [
+        "telegram",
+        "gifts",
+        "collectibles",
+        "ton",
+        "mcp"
+      ]
+    }
+  ]
+}
