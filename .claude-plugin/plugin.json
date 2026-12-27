@@ -23,5 +23,6 @@
   "documentationUrl": "https://ygift.app/mcp-docs",
   "supportUrl": "https://ygift.app/support",
   "privacyPolicyUrl": "https://ygift.app/privacy",
-  "termsOfServiceUrl": "https://ygift.app/terms"
+  "termsOfServiceUrl": "https://ygift.app/terms",
+  "icon": "./.claude-plugin/icon.png"
 }
